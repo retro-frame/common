@@ -13,7 +13,7 @@ Data Types Specification
 
 Repository:  <http://source.retro-frame.net/common>
 File:        /spec/rf-types.txt//
-Version:     01.01.00
+Version:     01.01.02
 Compliance:  Retro-Frame 1.1
 License:     MIT
 
@@ -53,6 +53,11 @@ Change history
   identifier changed to RCHAR and 24 bit versions added for Retro Characters in
   chapter 4.3; minor corrections.
 
+2026-12-20 : 01.01.02 : Ingo
+
+  STDINT identifiers added in new chapter 2.4; generic IEEE754 and MBF
+  identifiers added to chapters 3.2 and 3.3; minor corrections.
+
 
 Contents
 -------------------------------------------------------------------------------
@@ -66,7 +71,8 @@ Contents
    2.1  Integers with unspecified representation
    2.2  Unsigned integers
    2.3  Two's complement signed integers
-   2.4  Special integers
+   2.4  Standard integer representations
+   2.5  Special integers
 
 3. FLOATING POINT NUMBER TYPES
    3.1  Floating point numbers with unspecified representation
@@ -124,15 +130,15 @@ Parts of a data type or its representation may remain intentionally unspecified
 -------------------------------------------------------------------------------
 
 [GWBASIC]
-Microsoft(R) GW-BASIC User's Guide and Reference, Microsoft Corporation, 1987.
+Microsoft(R) GW-BASIC User's Guide and Reference, Microsoft Corporation 1987.
 
 [IEEE 754]
-IEEE Standard for Floating-Point Arithmetic, IEEE, July 2019, see
+IEEE Standard for Floating-Point Arithmetic, July 2019, see
 <https://ieeexplore.ieee.org/document/8766229>
 
 [ISO 10646]
 International Standard ISO/IEC 10646:2020 - Information technology - Universal
-coded characters set (UCS), sixth edition, 2020-12.
+coded characters set (UCS), sixth edition, 2020.
 
 [MBF]
 Microsoft Binary Format, Wikipedia, see
@@ -193,17 +199,39 @@ significant bits. The size of an unsigned integer is always n / 8 bytes. There
 is no negative zero.
 
   Identifier   Size         Endianness   Description
-  -----------  -----------  -----------  -----------------------------------
-  SINT-8      1 byte       n/a           8-bit signed integer
-  SINT-<n>    n / 8 bytes  unspecified   n-bit signed integer
-  SINT-<n>LE  n / 8 bytes  little        n-bit signed integer, little endian
-  SINT-<n>BE  n / 8 bytes  big           n-bit signed integer, big endian
+  -----------  -----------  -----------  ------------------------------------
+  SINT-8       1 byte       n/a           8-bit signed integer
+  SINT-<n>     n / 8 bytes  unspecified   n-bit signed integer
+  SINT-<n>LE   n / 8 bytes  little        n-bit signed integer, little endian
+  SINT-<n>BE   n / 8 bytes  big           n-bit signed integer, big endian
 
 The placedholder <n> in the identifier should be replaced by the actual value
 n, which must be a multiple of and greater than 8, in decimal representation.
 
 
-2.4 Special integers
+2.4 Standard integer representations
+-------------------------------------------------------------------------------
+
+Standard integer representations required UINT-<n> or SINT-<n> format for any
+<n> (note that UINT and SINT do not require such a format, in particular, SINT
+does not require the representation of negative values in the two's complement
+while STDINT does).
+
+  Identifier    Endianness   Format
+  ------------  -----------  ------------------------------------
+  STDINT        unspecified  UINT-<n> or SINT-<n> for any <n>
+  STDINT-LE     little       UINT-<n>LE or SINT-<n>LE for any <n>
+  STDINT-BE     big          UINT-<n>BE or SINT-<n>BE for any <n>
+  STDINT-8      n/a          UINT-8 or SINT-8
+  STDINT-<n>    unspecified  UINT-<n> or SINT-<n>
+  STDINT-<n>LE  little       UINT-<n>LE or SINT-<n>LE
+  STDINT-<n>BE  big          UINT-<n>BE or SINT-<n>BE
+
+The placedholder <n> in the identifier should be replaced by the actual value
+n, which must be a multiple of and greater than 8, in decimal representation.
+
+
+2.5 Special integers
 -------------------------------------------------------------------------------
 
 Special integers are all fixed-length integers which do not meet the
@@ -306,6 +334,14 @@ interpretation depends on the value of the exponent field:
   IEEE754-128BE  16 bytes  15  112  big          binary128 (quadruple
                                                  precision)
 
+The following identifiers specify IEEE754 format for any but unspecified <n>:
+
+  Identifier  Endianness   Format
+  ----------  -----------  -------------------------
+  IEEE754     unspecified  IEEE754-<n> for any <n>
+  IEEE754-LE  little       IEEE754-<n>LE for any <n>
+  IEEE754-BE  big          IEEE754-<n>BE for any <n>
+
 
 3.3 Microsoft binary format floating point numbers
 -------------------------------------------------------------------------------
@@ -342,6 +378,14 @@ part of the mantissa), the bias would be 129.
   MBF-64      8 bytes  unspecified  double-precision
   MBF-64LE    8 bytes  little       double-precision
   MBF-64BE    8 bytes  big          double-precision
+
+The following identifiers specify MBF format for any but unspecified <n>:
+
+  Identifier  Endianness   Format
+  ----------  -----------  ---------------------
+  MBF         unspecified  MBF-<n> for any <n>
+  MBF-LE      little       MBF-<n>LE for any <n>
+  MBF-BE      big          MBF-<n>BE for any <n>
 
 
 
