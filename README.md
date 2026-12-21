@@ -55,62 +55,65 @@ versions than the Retro-Frame Common Documentation respository.
 
 ## 2. General common documentation
 
-The directory `doc/` contains the following general common documentation:
+The directory `/doc/` contains the following general common documentation:
 
-* `doc/rf-def.txt` provides common definitions. Additional definitions may be
+* `/doc/rf-def.txt` provides common definitions. Additional definitions may be
   part of any documentation.
 
-* `doc/rf-guide.txt` provides guidelines (i.e. normative rules) which should be
-  observed for compliance to this version of Retro-Frame. While all Retro-Frame
-  guidelines are covered by this single document, other Retro-Endeavors may
-  provide subsidiary guidelines.
+* `/doc/rf-guide.txt` provides guidelines (i.e. normative rules) which should
+  be observed for compliance to this version of Retro-Frame. While all
+  Retro-Frame guidelines are covered by this single document, other
+  Retro-Endeavors may provide subsidiary guidelines.
 
 
 ## 3. Common specifications
 
-The directory `spec/` contains the following common specifications:
+The directory `/spec/` contains the following common specifications:
 
-* `spec/rf-char.txt` provides a specification of Retro-Frame characters, which
+* `/spec/rf-char.txt` provides a specification of Retro-Frame characters, which
   are a superset of Unicode, and corresponding character encodings.
 
-* `spec/rf-path.txt` provides a specification of a universal path
+* `/spec/rf-path.txt` provides a specification of a universal path
   representation which is used to locate an object on a file system in an
   environment-independent manner. In addition, the translation of a universal
   path from or to a native (i.e. environment-dependent) path is specified.
 
-* `spec/rf-syntax.txt` provides a specification of a metasyntax and, based on
+* `/spec/rf-syntax.txt` provides a specification of a metasyntax and, based on
   this, specifications of a syntax for text respective binary data format
   specifications. Despite their intended use, the metasyntax and/or the syntax
   specifications may also be used for other purposes.
 
-* `spec/rf-trbv.txt` provides a specification of textual representation of
+* `/spec/rf-trbv.txt` provides a specification of textual representation of
   binary values which may be used to transmit, identify or verify a long
   sequence of bits using language rather than digits.
 
-* `spec/rf-types.txt` provides common Retro-Frame codes (i.e. a code list) for
+* `/spec/rf-types.txt` provides common Retro-Frame codes (i.e. a code list) for
   specified data types. The data types covered are integer, floating point
   number and character types.
 
 
 ## 4. Templates
 
-The directory `template/` contains the following templates:
+The directory `/template/` contains the following templates:
 
-* `template/DOC_manual.bib` provides a generic BibTeX file with examples used
+* `/template/DOC_manual.bib` provides a generic BibTeX file with examples used
   by the **LaTeX** template files (see below).
 
-* `template/DOC_manual_de.tex` provides a generic manual template in **LaTeX**
+* `/template/DOC_manual_de.tex` provides a generic manual template in **LaTeX**
   format for German language.
 
-* `template/DOC_manual_en.tex` provides a generic manual template in **LaTeX**
+* `/template/DOC_manual_en.tex` provides a generic manual template in **LaTeX**
   format for English language.
 
-* `template/rf-doc.txt` contains the generic document template in text format.
+* `/template/releases.txt` provides a generic release notes template in text
+  format.
+
+* `/template/rf-doc.txt` contains the generic document template in text format.
   As this template may be used for endeavors other than Retro-Frame, the
   **FIGlet** of the text "\<Retro-Endeavor\>" should be replaced by the name of
   the actual endeavor in **FIGlet** standard font.
 
-* `template/rf-readme.md` provides a generic readme file template in
+* `/template/rf-readme.md` provides a generic readme file template in
   **Markdown** format.
 
 
