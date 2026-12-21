@@ -6,17 +6,45 @@ RETRO-FRAME COMMON RELEASE NOTES
 Relase 01.02 history
 -------------------------------------------------------------------------------
 
-2026-10-17 01.01.00 : Ingo
 
-- Corrected error message on exception in function SQR if argument is less than
-  zero.
+
+Relase 01.01 history
+-------------------------------------------------------------------------------
+
+2026-12-21 : 01.01.02 : Ingo
+
+- Document doc/rf-guide.txt// updated (see change history).
+- Document spec/rf-char.txt// updated (see change history).
+- Document spec/rf-trbv.txt// updated (see change history).
+- Document spec/rf-types.txt// updated (see change history).
+
+2026-11-07 : 01.01.01 : Ingo
+
+- Document doc/rf-guide.txt// updated (see change history).
+- Document spec/rf-char.txt// updated (see change history).
 
 
 Relase 01.00 history
 -------------------------------------------------------------------------------
 
-2026-02-14 : 01.00.00 : Ingo
+2026-10-17 : 01.01.00 : Ingo
 
-2026-02-14 : 01.00.00 : Ingo
+- Compliance: Switched to Retro-Frame 1.1.
+- Document doc/rf-def.txt// updated (see change history).
+- Document doc/rf-guide.txt// updated (see change history).
+- Document spec/rf-char.txt// updated (see change history).
+- Document spec/rf-path.txt// updated (see change history).
+- Document spec/rf-trbv.txt// added (Textual Representation of Binary Values).
+- Document spec/rf-types.txt// updated (see change history).
+- Document template/DOC_manual.bib// added (TeX bibliography template).
+- Document template/DOC_manual_de.txt// added (German TeX document template).
+- Document template/DOC_manual_en.txt// added (English TeX document template).
 
-- Initial version.
+
+2026-02-28 : 01.00.02 : Ingo
+
+- Document spec/rf-char.txt// updated (see change history).
+
+2026-02-16 : 01.00.01 : Ingo
+
+- Document spec/rf-char.txt// updated (see change history).
