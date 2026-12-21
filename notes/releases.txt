@@ -3,13 +3,14 @@ RETRO-FRAME COMMON RELEASE NOTES
 ===============================================================================
 
 
-Relase 01.02 history
--------------------------------------------------------------------------------
-
-
-
 Relase 01.01 history
 -------------------------------------------------------------------------------
+
+2026-12-21 : 01.01.03 : Ingo
+
+- Document doc/rf-guide.txt// updated (see change history).
+- Document notes/releases.txt// added (release notes).
+- Document template/releases.txt// added (release notes template).
 
 2026-12-21 : 01.01.02 : Ingo
 
@@ -22,10 +23,6 @@ Relase 01.01 history
 
 - Document doc/rf-guide.txt// updated (see change history).
 - Document spec/rf-char.txt// updated (see change history).
-
-
-Relase 01.00 history
--------------------------------------------------------------------------------
 
 2026-10-17 : 01.01.00 : Ingo
 
@@ -41,6 +38,9 @@ Relase 01.00 history
 - Document template/DOC_manual_en.txt// added (English TeX document template).
 
 
+Relase 01.00 history
+-------------------------------------------------------------------------------
+
 2026-02-28 : 01.00.02 : Ingo
 
 - Document spec/rf-char.txt// updated (see change history).
@@ -48,3 +48,7 @@ Relase 01.00 history
 2026-02-16 : 01.00.01 : Ingo
 
 - Document spec/rf-char.txt// updated (see change history).
+
+2026-02-14 : 01.00.00 : Ingo
+
+- Initial version.
