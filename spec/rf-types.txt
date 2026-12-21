@@ -53,7 +53,7 @@ Change history
   identifier changed to RCHAR and 24 bit versions added for Retro Characters in
   chapter 4.3; minor corrections.
 
-2026-12-20 : 01.01.02 : Ingo
+2026-12-21 : 01.01.02 : Ingo
 
   STDINT identifiers added in new chapter 2.4; generic IEEE754 and MBF
   identifiers added to chapters 3.2 and 3.3; minor corrections.
@@ -113,7 +113,7 @@ versions than the Retro-Frame Common Documentation respository.
 1.2 Scope
 -------------------------------------------------------------------------------
 
-This document provides common codes (i.e. a code list) for specified data
+This document provides common codes (i.e. a CODE LIST) for specified data
 types. In particular, those codes may be used as terminal symbols for binary
 data format specifications (see /spec/rf-syntax.txt//) and environment
 constraints (see /spec/rf-template.txt//).
