@@ -116,7 +116,7 @@ versions than the Retro-Frame Common Documentation respository.
 This document provides common codes (i.e. a CODE LIST) for specified data
 types. In particular, those codes may be used as terminal symbols for binary
 data format specifications (see /spec/rf-syntax.txt//) and environment
-constraints (see /spec/rf-template.txt//).
+constraints (see /template/rf-doc.txt//).
 
 The data types covered are integer, floating point number and character types.
 Other data types may be used anyway but there is no defined code specified by
