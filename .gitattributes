@@ -1,3 +1,4 @@
 doc/** linguist-documentation=true
+notes/** linguist-documentation=true
 spec/** linguist-documentation=true
 template/** linguist-documentation=true

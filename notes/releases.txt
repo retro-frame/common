@@ -1,0 +1,22 @@
+
+RETRO-FRAME COMMON RELEASE NOTES
+===============================================================================
+
+
+Relase 01.02 history
+-------------------------------------------------------------------------------
+
+2026-10-17 01.01.00 : Ingo
+
+- Corrected error message on exception in function SQR if argument is less than
+  zero.
+
+
+Relase 01.00 history
+-------------------------------------------------------------------------------
+
+2026-02-14 : 01.00.00 : Ingo
+
+2026-02-14 : 01.00.00 : Ingo
+
+- Initial version.
