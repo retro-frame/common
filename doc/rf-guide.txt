@@ -56,10 +56,10 @@ Change history
 
   Clearifications and corrections regarding local paths in chapter 5.1.
 
-2026-12-21 : 01.01.03 : Ingo
+2026-12-24 : 01.01.03 : Ingo
 
   Examples changed in chapter 5.1; additional features of readme files added to
-  chapter 5.4; adoptions in chapters 5.6 and 8.3; minor corrections.
+  chapter 5.4; adoptions in chapters 4.2, 4.3, 5.6 and 8.3; minor corrections.
 
 
 Contents
@@ -86,7 +86,7 @@ Contents
 4. SOFTWARE RELEASE LIFE CYCLE AND COMPATIBILITY REQUIREMENTS
    4.1  Pre-release (development, test)
    4.2  Release (initial, major or minor)
-   4.3  Support (patches, additions, corrections and deprecation)
+   4.3  Support (patches, corrections and deprecation)
 
 5. FILE SYSTEM AND REPOSITORIES
    5.1  Local paths
@@ -515,10 +515,6 @@ fully backward compatible:
     specifications from previous minor versions even if parts may become
     deprecated (see chapter 7.5).
 
-While substancial changes in DEFINITIONS or GUIDELINES always require a new
-minor version, added DESCRIPTIONS, INSTRUCTIONS, TEMPLATES or SPECIFICATIONS
-may be introduced by a support version (see chapter 4.3) instead.
-
 Regarding SPECIFICATIONS, the compatibility requirements depend on the type of
 the specification:
 
@@ -553,14 +549,14 @@ For types of specifications which are not included in this list, an analogous
 meaning of compatibility shall be applied.
 
 
-4.3 Support (patches, additions, corrections and deprecation)
+4.3 Support (patches, corrections and deprecation)
 -------------------------------------------------------------------------------
 
-After release, a software may still be supported in order to fix bugs and/or
-security issues when they become known by means of a patch. In terms of
-documentation, errors which need correction may be identified after release.
+After release, a SOFTWARE may still be supported in order to fix bugs and/or
+security issues when they become known by means of a patch. In DOCUMENTATION,
+errors which may be identified after release, may be corrected.
 
-A patch of the SOFTWARE is not supposed to add or change functionality except
+A patch of the software is not supposed to add or change functionality except
 fixing the problem.
 
 If a severe bug and/or security issue is known but fixing is not possible or
@@ -569,8 +565,8 @@ should be created anyway which at least indicates deprecation. A new patch
 which fixes the problem may be created so that the release becomes valid again
 (thus, deprecation of a release is not considered final).
 
-Beside fixes, support versions may contain additional DESCRIPTIONS,
-INSTRUCTIONS, TEMPLATES and/or SPECIFICATIONS (see chapter 4.2).
+However, substancial changes in software or documentation, including adding new
+files, always require a new release (i.e. a new minor or major version).
 
 
 
@@ -829,7 +825,7 @@ may take place but in some cases manual resolving is required.
 
 The branches of a repository may be depicted as follows:
 
-main branch <--------+
+default branch <-----+
 |                    | merge
 +-- working branch --+
 |                    |
@@ -853,6 +849,17 @@ such a merge, the working branch may or may not refer to the resulting commit.
 If not, the working branch should be moved to the head (e.g. by a "fast-forward
 merge") or be deleted (after this, a new working branch of the same name may be
 created).
+
+When a new release version is being developed, a "pre-release" branch (which
+should be named so if possible) may be created. In that case, working branches
+should be created on the pre-release branch and commits should be merged to
+the pre-release branch rather than to the default branch. In such a case, the
+default respectively main branch points to the most recent release while the
+pre-release branch points to the most recent pre-release. Note that squashed
+merge commits may be used on one or even both of those branches. In particular,
+if the pre-release branch is squashed before merged to the default branch, the
+individual pre-release versions will have no individual commits on the default
+branch. This may or may not be desireable and may be used at discretion.
 
 
 
