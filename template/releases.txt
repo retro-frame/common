@@ -1,0 +1,30 @@
+
+<RETRO-ENDEAVOR> <REPOSITORY NAME> RELEASE NOTES
+===============================================================================
+
+
+Relase <release version> history
+-------------------------------------------------------------------------------
+
+[
+<YYYY-MM-DD> : <Version number> : <User identifier> [ , <User identifier> ]*
+
+- [<Prefix>: ]<Description of change>
+- [<Prefix>: ]<Description of change>
+...
+]*
+
+
+Relase 01.00 history
+-------------------------------------------------------------------------------
+
+[
+<YYYY-MM-DD> : <Version number> : <User identifier> [ , <User identifier> ]*
+
+- [<Prefix>: ]<Description of change>
+- [<Prefix>: ]<Description of change>
+...
+]*
+<YYYY-MM-DD> : 01.00.00 : <User identifier> [ , <User identifier> ]*
+
+- Initial version.

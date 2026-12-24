@@ -13,7 +13,7 @@ Guidelines
 
 Repository:  <http://source.retro-frame.net/common>
 File:        /doc/rf-guide.txt//
-Version:     01.01.01
+Version:     01.01.03
 Compliance:  Retro-Frame 1.1
 License:     MIT
 
@@ -56,6 +56,11 @@ Change history
 
   Clearifications and corrections regarding local paths in chapter 5.1.
 
+2026-12-24 : 01.01.03 : Ingo
+
+  Examples changed in chapter 5.1; additional features of readme files added to
+  chapter 5.4; adoptions in chapters 4.2, 4.3, 5.6 and 8.3; minor corrections.
+
 
 Contents
 -------------------------------------------------------------------------------
@@ -81,7 +86,7 @@ Contents
 4. SOFTWARE RELEASE LIFE CYCLE AND COMPATIBILITY REQUIREMENTS
    4.1  Pre-release (development, test)
    4.2  Release (initial, major or minor)
-   4.3  Support (patches, additions, corrections and deprecation)
+   4.3  Support (patches, corrections and deprecation)
 
 5. FILE SYSTEM AND REPOSITORIES
    5.1  Local paths
@@ -340,7 +345,7 @@ SOFTWARE.
 -------------------------------------------------------------------------------
 
 In general, the environment in which development of the SOFTWARE takes place is
-not specified. In particular, retro software can be developed on modern systems
+not specified. In particular, retro software may be developed on modern systems
 which are quite different from the systems which are intended to translate or
 execute the SOFTWARE.
 
@@ -357,12 +362,12 @@ range of environments, only a few aspects have to be considered:
 - The file and path names must be supported. In order to avoid the minimum
   standard which would be supported by all development systems, slightly
   restricted conventions are used which allow the mapping to native file and
-  path names (see chapters 2.4, 5.1 and 5.5). However, in the worst case, files
-  and paths must be renamend manually.
+  path names (see chapters 2.4, 5.1 and 5.5). However, in worst case, files and
+  paths must be renamend manually.
 
 - If text files in repositories are not automatically translated to the native
   character encoding (see chapter 5.2), the development environment must be
-  capable of reading plain ASCII and, if required, UTF-8 encoded files. In the
+  capable of reading plain ASCII and, if required, UTF-8 encoded files. In
   worst case, text files must be translated manually.
 
 - If possible, CONTROL FILES of different environments should be kept in
@@ -413,8 +418,8 @@ requirements regarding the translation environment (envrionmental constraints).
 If translation was required to build a PRODUCT, the resulting binary code (e.g.
 the instruction set) must be compatible to the execution environment.
 
-If translation was not required (e.g. if an interpreter or scrip language is
-used), all same aspects like for the translation environment apply.
+If translation was not required (e.g. if an interpreter or script language is
+used), the same aspects like for the translation environment apply.
 
 Additionally, all aspects must be taken into account which are required for
 proper execution:
@@ -510,10 +515,6 @@ fully backward compatible:
     specifications from previous minor versions even if parts may become
     deprecated (see chapter 7.5).
 
-While substancial changes in DEFINITIONS or GUIDELINES always require a new
-minor version, additional DESCRIPTIONS, INSTRUCTIONS and/or SPECIFICATIONS may
-be introduced by a support version (see chapter 4.3) instead.
-
 Regarding SPECIFICATIONS, the compatibility requirements depend on the type of
 the specification:
 
@@ -548,15 +549,15 @@ For types of specifications which are not included in this list, an analogous
 meaning of compatibility shall be applied.
 
 
-4.3 Support (patches, additions, corrections and deprecation)
+4.3 Support (patches, corrections and deprecation)
 -------------------------------------------------------------------------------
 
-After release, a software may still be supported in order to fix bugs and/or
-security issues when they become known by means of a patch. In terms of
-documentation, errors which need correction may be identified after release.
+After release, a SOFTWARE may still be supported in order to fix bugs and/or
+security issues when they become known by means of a patch. In DOCUMENTATION,
+errors which may be identified after release, may be corrected.
 
-A patch is not supposed to add or change functionality except fixing the
-problem.
+A patch of the software is not supposed to add or change functionality except
+fixing the problem.
 
 If a severe bug and/or security issue is known but fixing is not possible or
 considered too complex, the release may be deprecated. In this case, a patch
@@ -564,8 +565,8 @@ should be created anyway which at least indicates deprecation. A new patch
 which fixes the problem may be created so that the release becomes valid again
 (thus, deprecation of a release is not considered final).
 
-Beside fixes, support versions may contain additional DESCRIPTIONS,
-INSTRUCTIONS and/or SPECIFICATIONS.
+However, substancial changes in software or documentation, including adding new
+files, always require a new release (i.e. a new minor or major version).
 
 
 
@@ -574,7 +575,7 @@ INSTRUCTIONS and/or SPECIFICATIONS.
 
 All workfiles should be part of a REPOSITORY. Access control, version control
 (i.e. commits, tags, branches, merges and pull requests), backup and licensing
-always affects the entire repository.
+always affect the entire repository.
 
 
 5.1 Local paths
@@ -585,29 +586,33 @@ interest, on the local file system. It is recommended to choose an appropriate
 common native base directory and to create a directory for each Retro-Endeavor
 using its name as the directory name (if possible), for example:
 
-  $<native-base-directory>/Retro-Frame/
   $<native-base-directory>/Retro-BASIC/
   $<native-base-directory>/Retro-C/
+  $<native-base-directory>/Retro-CPP/
+  $<native-base-directory>/Retro-Pascal/
 
 If not all directory names would be allowed by the file system, the initials
 of the Retro-Endeavors may be used in uppercase and without the hyphen, for
 example:
 
-  $<native-base-directory>/RF/
   $<native-base-directory>/RB/
   $<native-base-directory>/RC/
+  $<native-base-directory>/RCPP/
+  $<native-base-directory>/RP/
 
 In each Retro-Endeavor directory, the following sub-directories should be used
 as the mount point for REPOSITORIES:
 
-- The sub-directory dev/ should be the mount point for development repositories
-  whose work files may be modified by development activities. Note that during
-  development, the repository may not have a valid version (see chapter 7.2).
+- The sub-directory :dev/ should be the mount point for development
+  repositories whose work files may be modified by development activities.
+  Note that during development, the repository may not have a valid version
+  (see chapter 7.2).
 
-- The sub-directory release/ should be the mount point for release repositories
-  whose work files must have a fixed version state and must not be modified any
-  more. If all versions and dependencies haven been chosen properly, a clean
-  build may be performed and/or program files may be executed.
+- The sub-directory :release/ should be the mount point for release
+  repositories whose work files must have a fixed version state and must not
+  be modified any more. If all versions and dependencies haven been chosen
+  properly, a clean build may be performed and/or program files may be
+  executed.
 
 If a repository is created, exported or cloned to such a mount point, the local
 relative path of the repository should be the name of the repository except
@@ -649,7 +654,7 @@ Examples:
 -------------------------------------------------------------------------------
 
 In order to support a wide range of environments (see chapter 3), it would be
-desireable that the version control systems, if used, automatically encodes
+desireable that the version control system, if used, automatically encodes
 text in the native CHARACTER ENCODING of the current environment. In this case,
 the actual character encoding of text files in the repository would be
 transparent. It must be ensured that CHARACTERS which cannot be represented by
@@ -719,10 +724,12 @@ the following elements:
 - Dependencies, if applicable
 - Compliance
 - License type and file, if applicable
-- Copyright notice
+- Copyright notice(s)
 - Table of contents
 - Overview of the contents of the repository
+- References to parts from external sources, if included in the repository.
 - Instructions how to build an executable from the source, if applicable
+- Compile options, if applicable
 - Usage (i.e. instructions how to use the SOFTWARE), if applicable
 - Configuration options, if applicable
 - Descriptions of the DOCUMENTATION parts, if applicable
@@ -748,6 +755,14 @@ Examples:
 - Copyright (c) 2021-2023, 2025 <contributer-1>
   Copyright (c) 2021, 2024 <contributer-2>
   Copyright (c) 2025-2026 <contributer-3>
+
+If parts from external sources are included in the repository (e.g. from the
+public domain), a general hint should be given as part of the copyright notice,
+referring to the section which describes the details (see above). If product
+names, logos, and brands of third parties are used or may be used, it should be
+clearified that they are property of their respective owners. In principle, the
+legal ownership or copyright of third parties should be disclosed transparently
+and no misleading impression shall be created.
 
 The readme file should either be a plain text file "README" or a [MARKDOWN]
 file "README.md" and should also be located in the root directory of the
@@ -790,21 +805,27 @@ The initial branch shall remain the default branch, if the repository supports
 one (i.e. the default branch shall never be changed).
 
 For each release, a dedicated branch with the fixed width version number of the
-release as the name shall be created in order to allow support versions for
-this release (e.g. by providing a patch) without affecting other releases. Note
-that the commit on which a release branch is applied will also have a version
-tag of that release (e.g. the commit where the branch "02.07" forks will also
-have the version tag "02.07.00", see chapter 7.2).
+release as the name shall be created as soon as a commit on the default branch
+occurs which is no longer considered part of the (previous) release. In other
+words, as long as a release is represented by the head of the default branch,
+no explicit branch for that release exists and if a new release begins, it is
+based on the last commit of the previous release on the default branch.
+
+However, when the default branch no longer represents a release, a release
+branch is required in order to allow support versions for that release (e.g.
+providing a patch) without affecting other releases. Note that the commit on
+which a release branch is applied may or may not have a version tag of that
+release.
 
 Additional working branches may be used during development. When work on such a
 branch is finished, the results should be merged into the parent branch (e.g.
-the main branch). Pull requests, if provided, may be used to indicate that such
-a merge is requested. If conflicts occur during merge, automatic resolving may
-take place but in some cases manual resolving is required.
+the default branch). Pull requests, if provided, may be used to indicate that
+such a merge is requested. If conflicts occur during merge, automatic resolving
+may take place but in some cases manual resolving is required.
 
 The branches of a repository may be depicted as follows:
 
-main branch <--------+
+default branch <-----+
 |                    | merge
 +-- working branch --+
 |                    |
@@ -820,6 +841,25 @@ main branch <--------+
 |
 +-- release branch
     ...
+
+If "squashed" merge commits are provided, all commits of the working branch may
+be applied to the parent branch as a single commit which contains all changes
+made at discretion. While the parent branch shall always become the head after
+such a merge, the working branch may or may not refer to the resulting commit.
+If not, the working branch should be moved to the head (e.g. by a "fast-forward
+merge") or be deleted (after this, a new working branch of the same name may be
+created).
+
+When a new release version is being developed, a "pre-release" branch (which
+should be named so if possible) may be created. In that case, working branches
+should be created on the pre-release branch and commits should be merged to
+the pre-release branch rather than to the default branch. In such a case, the
+default respectively main branch points to the most recent release while the
+pre-release branch points to the most recent pre-release. Note that squashed
+merge commits may be used on one or even both of those branches. In particular,
+if the pre-release branch is squashed before merged to the default branch, the
+individual pre-release versions will have no individual commits on the default
+branch. This may or may not be desireable and may be used at discretion.
 
 
 
@@ -1251,8 +1291,8 @@ Security level "low":
   a false sense of security).
 
 - Unless the environment in which the program file(s) are executed as well as
-  data is transmitted or stored is trusted, only information or environments of
-  maximum impact level "low" should be used.
+  transmission or storage of data is trusted, only information or environments
+  of maximum impact level "low" should be used.
 
 - Whenever a program file on this security level is started, the user must be
   warned. Before weak operations become effective, the user's agreement should
@@ -1262,19 +1302,18 @@ Security level "low":
 
 Security level "medium":
 
-- The security level "medium" indicates that security has been considered but
-  not explicitly verified (e.g. by means of a peer-review or a penetration
-  test). In addition, weak user choices, which may impact the confidentiality
-  or integrity of the data processed, are not prevented (e.g. less complex
-  passwords).
+- The security level "medium" indicates that security was taken into account
+  but is not explicitly considered strong by current standards. In addition,
+  weak user choices, which may impact the confidentiality or integrity of the
+  data processed, are not prevented (e.g. less complex passwords).
 
 - This includes cryptographic algorithms which are considered weak or
-  deprecated (e.g. DES or MD5) and may be chosen by the user arbitrarily or
-  negotiated (e.g. by a network protocol).
+  deprecated but not known to be broken (e.g. Triple-DES or SHA-1) and may be
+  chosen by the user arbitrarily or negotiated (e.g. by a network protocol).
 
 - Unless the environment in which the program file(s) are executed as well as
-  data is transmitted or stored is trusted, only information or environments of
-  maximum impact level "medium" should be used.
+  transmission or storage of data is trusted, only information or environments
+  of maximum impact level "medium" should be used.
 
 - This security level is considered the default mode of retro programming.
   Thus, an explicit warning or even confirmation is not required but a hint
@@ -1282,9 +1321,9 @@ Security level "medium":
 
 Security level "high":
 
-- The security level "high" indicates that security has been considered and is
-  considered strong according to current standards. No insecure operations are
-  allowed. Weak or deprecated operations or cryptographic algorithms are
+- The security level "high" indicates that security was taken into account and
+  is explicitly considered strong by current standards. No insecure operations
+  are allowed. Weak or deprecated operations or cryptographic algorithms are
   allowed but require an explicit warning and confirmation by the user.
 
 - This security level must only be assumed if stated explicitly.
