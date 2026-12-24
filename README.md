@@ -39,7 +39,7 @@ be used as a whole or partially for other purposes.
 * Also part of Retro-Frame are individual ***Retro-Frame Specifications***
   repositories which provide specifications covering specific topics (e.g. data
   formats, codepages, algorithms or protocols). These repositories may be
-  online available from the **Retro-Frame** homepage
+  online available from the **Retro-Frame** homepage.
   \<[http://source.retro-frame.net/](http://source.retro-frame.net/)\>.
 
 As Retro-Frame is evolving, declarations of compliance should always refer to a
