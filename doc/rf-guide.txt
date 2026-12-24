@@ -13,8 +13,8 @@ Guidelines
 
 Repository:  <http://source.retro-frame.net/common>
 File:        /doc/rf-guide.txt//
-Version:     01.01.03
-Compliance:  Retro-Frame 1.1
+Version:     01.02!00
+Compliance:  Retro-Frame 1.2
 License:     MIT
 
 Copyright (c) 2025-2026 Ingo Boehmer <ingo@retro-leisure.net>
@@ -56,7 +56,7 @@ Change history
 
   Clearifications and corrections regarding local paths in chapter 5.1.
 
-2026-12-24 : 01.01.03 : Ingo
+2026-12-24 : 01.02.00 : Ingo
 
   Examples changed in chapter 5.1; additional features of readme files added to
   chapter 5.4; adoptions in chapters 4.2, 4.3, 5.6 and 8.3; minor corrections.
@@ -134,7 +134,7 @@ As Retro-Frame is evolving, declarations of compliance should always refer to
 a specific release version of this repository (i.e. the common documentation).
 If a general intention of compliance is expressed, a reference to the major
 version may be given by "Retro-Frame 1.x". However, an actual reference should
-specify the minor version as well (e.g. "Retro-Frame 1.1").
+specify the minor version as well (e.g. "Retro-Frame 1.2").
 
 Note that the individual topic-related specifications (e.g. a data format)
 use independent version numbers and the repositories may have different minor

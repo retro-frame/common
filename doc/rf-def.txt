@@ -13,8 +13,8 @@ Definitions
 
 Repository:  <http://source.retro-frame.net/common>
 File:        /doc/rf-def.txt//
-Version:     01.01.00
-Compliance:  Retro-Frame 1.1
+Version:     01.02!00
+Compliance:  Retro-Frame 1.2
 License:     MIT
 
 Copyright (c) 2025-2026 Ingo Boehmer <ingo@retro-leisure.net>
@@ -50,6 +50,10 @@ Change history
 2026-10-11 : 01.01.00 : Ingo
 
   Compliance switched to Retro-Frame 1.1; minor addition in chapter 1.2.
+
+2026-12-24 : 01.02.00 : Ingo
+
+  Compliance switched to Retro-Frame 1.2.
 
 
 Contents
@@ -139,7 +143,7 @@ As Retro-Frame is evolving, declarations of compliance should always refer to
 a specific release version of this repository (i.e. the common documentation).
 If a general intention of compliance is expressed, a reference to the major
 version may be given by "Retro-Frame 1.x". However, an actual reference should
-specify the minor version as well (e.g. "Retro-Frame 1.1").
+specify the minor version as well (e.g. "Retro-Frame 1.2").
 
 Note that the individual topic-related specifications (e.g. a data format)
 use independent version numbers and the repositories may have different minor

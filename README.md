@@ -2,7 +2,7 @@
 
 **Endeavor: Retro-Frame**  
 **Repository: \<[http://source.retro-frame.net/common](http://source.retro-frame.net/common)\>**  
-**Version: 1.1.3**  
+**Version: 1.2!0**  
 **Compliance: Retro-Frame 1.1**  
 **License: MIT (see `LICENSE`)**  
 
