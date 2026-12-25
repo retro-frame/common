@@ -3,14 +3,19 @@ RETRO-FRAME COMMON RELEASE NOTES
 ===============================================================================
 
 
-Relase 01.01 history
+Relase 01.02 history
 -------------------------------------------------------------------------------
 
-yyyy-mm-dd : 01.01.03 : Ingo
+yyyy-mm-dd : 01.02.00 : Ingo
 
+- Compliance: Switched to Retro-Frame 1.2.
 - Document /doc/rf-guide.txt// updated (see document's change history).
 - Document /notes/releases.txt// added (release notes).
 - Document /template/releases.txt// added (release notes template).
+
+
+Relase 01.01 history
+-------------------------------------------------------------------------------
 
 2026-12-21 : 01.01.02 : Ingo
 
